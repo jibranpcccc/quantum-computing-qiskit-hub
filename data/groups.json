@@ -1,5 +1,24 @@
 [
   {
+    "id": "quantum-computing-qiskit-hub-discord-15",
+    "title": "Bloomberg Market Feed Channel",
+    "platform": "Telegram",
+    "category": "Trading & Stocks",
+    "memberCount": "110,000+ members",
+    "description": "Active market discord providing live voice trading rooms, technical chart analysis, and economic calendar feeds.",
+    "joinUrl": "https://t.me/bloomberg",
+    "tags": [
+      "stocks",
+      "trading",
+      "discord",
+      "market"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "quantum-computing-qiskit-hub-reddit-14",
     "title": "Stock Market Discord Hub",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -606,24 +625,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "quantum-computing-qiskit-hub-discord-15",
-    "title": "Bloomberg Market Feed Channel",
-    "platform": "Telegram",
-    "category": "Trading & Stocks",
-    "memberCount": "110,000+ members",
-    "description": "Active market discord providing live voice trading rooms, technical chart analysis, and economic calendar feeds.",
-    "joinUrl": "https://t.me/bloomberg",
-    "tags": [
-      "stocks",
-      "trading",
-      "discord",
-      "market"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "quantum-computing-qiskit-hub-telegram-16",
